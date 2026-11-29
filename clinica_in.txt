@@ -1,0 +1,48 @@
+5
+250
+Ze Chico
+Pediatria
+349
+Pedro Olavo
+Neurologia
+512
+Ana Lima
+Urologia
+601
+Marcos Reis
+Ortopedia
+732
+Teia Olivia
+Dermatologia
+6
+789
+Carlos
+67
+826
+Manoel
+35
+913
+Joana
+52
+104
+Lucas
+8
+455
+Marta
+44
+237
+Teresa
+15
+6
+250
+789
+250
+104
+349
+826
+512
+913
+512
+455
+601
+237
