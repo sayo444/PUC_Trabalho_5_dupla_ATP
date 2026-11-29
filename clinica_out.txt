@@ -1,0 +1,4 @@
+Quantidade de consultas de pediatras: 2
+Quantidade de consultas de médicos não neurologistas: 5
+Soma das idades dos pacientes atendidos por urologistas: 96
+Média das idades dos pacientes atendidos por urologistas: 48,00

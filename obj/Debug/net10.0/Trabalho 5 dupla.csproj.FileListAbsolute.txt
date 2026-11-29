@@ -1,0 +1,15 @@
+C:\Users\endre\OneDrive\Desktop\faculdade\ATP\Trabalho 5 dupla\bin\Debug\net10.0\Trabalho 5 dupla.exe
+C:\Users\endre\OneDrive\Desktop\faculdade\ATP\Trabalho 5 dupla\bin\Debug\net10.0\Trabalho 5 dupla.deps.json
+C:\Users\endre\OneDrive\Desktop\faculdade\ATP\Trabalho 5 dupla\bin\Debug\net10.0\Trabalho 5 dupla.runtimeconfig.json
+C:\Users\endre\OneDrive\Desktop\faculdade\ATP\Trabalho 5 dupla\bin\Debug\net10.0\Trabalho 5 dupla.dll
+C:\Users\endre\OneDrive\Desktop\faculdade\ATP\Trabalho 5 dupla\bin\Debug\net10.0\Trabalho 5 dupla.pdb
+C:\Users\endre\OneDrive\Desktop\faculdade\ATP\Trabalho 5 dupla\obj\Debug\net10.0\Trabalho 5 dupla.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\endre\OneDrive\Desktop\faculdade\ATP\Trabalho 5 dupla\obj\Debug\net10.0\Trabalho 5 dupla.AssemblyInfoInputs.cache
+C:\Users\endre\OneDrive\Desktop\faculdade\ATP\Trabalho 5 dupla\obj\Debug\net10.0\Trabalho 5 dupla.AssemblyInfo.cs
+C:\Users\endre\OneDrive\Desktop\faculdade\ATP\Trabalho 5 dupla\obj\Debug\net10.0\Trabalho 5 dupla.csproj.CoreCompileInputs.cache
+C:\Users\endre\OneDrive\Desktop\faculdade\ATP\Trabalho 5 dupla\obj\Debug\net10.0\Trabalho 5 dupla.sourcelink.json
+C:\Users\endre\OneDrive\Desktop\faculdade\ATP\Trabalho 5 dupla\obj\Debug\net10.0\Trabalho 5 dupla.dll
+C:\Users\endre\OneDrive\Desktop\faculdade\ATP\Trabalho 5 dupla\obj\Debug\net10.0\refint\Trabalho 5 dupla.dll
+C:\Users\endre\OneDrive\Desktop\faculdade\ATP\Trabalho 5 dupla\obj\Debug\net10.0\Trabalho 5 dupla.pdb
+C:\Users\endre\OneDrive\Desktop\faculdade\ATP\Trabalho 5 dupla\obj\Debug\net10.0\Trabalho 5 dupla.genruntimeconfig.cache
+C:\Users\endre\OneDrive\Desktop\faculdade\ATP\Trabalho 5 dupla\obj\Debug\net10.0\ref\Trabalho 5 dupla.dll
