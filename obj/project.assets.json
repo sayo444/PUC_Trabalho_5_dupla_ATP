@@ -8,19 +8,19 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\endre\\.nuget\\packages\\": {}
+    "C:\\Users\\alfre\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\endre\\OneDrive\\Desktop\\faculdade\\ATP\\Trabalho 5 dupla\\Trabalho 5 dupla.csproj",
+      "projectUniqueName": "C:\\Users\\alfre\\OneDrive\\Área de Trabalho\\Meus programas\\ATP\\Trabalho5\\PUC_Trabalho_5_dupla_ATP\\Trabalho 5 dupla.csproj",
       "projectName": "Trabalho 5 dupla",
-      "projectPath": "C:\\Users\\endre\\OneDrive\\Desktop\\faculdade\\ATP\\Trabalho 5 dupla\\Trabalho 5 dupla.csproj",
-      "packagesPath": "C:\\Users\\endre\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\endre\\OneDrive\\Desktop\\faculdade\\ATP\\Trabalho 5 dupla\\obj\\",
+      "projectPath": "C:\\Users\\alfre\\OneDrive\\Área de Trabalho\\Meus programas\\ATP\\Trabalho5\\PUC_Trabalho_5_dupla_ATP\\Trabalho 5 dupla.csproj",
+      "packagesPath": "C:\\Users\\alfre\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\alfre\\OneDrive\\Área de Trabalho\\Meus programas\\ATP\\Trabalho5\\PUC_Trabalho_5_dupla_ATP\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\endre\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\alfre\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -67,7 +67,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

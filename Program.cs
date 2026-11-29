@@ -14,7 +14,8 @@
     static void Main()
     {
         LerCadastros();
-
+        ProcessarConsultas();
+        arqEntrada.Close();
         arqSaida.Close();
     }
 
@@ -98,4 +99,59 @@
         arqSaida.WriteLine(texto);
     }
 
+    static void ProcessarConsultas()
+    {
+        int qtdConsultas = int.Parse(arqEntrada.ReadLine());
+        int[,] consultas = new int[qtdConsultas, 2];
+
+        for (int i = 0; i < qtdConsultas; i++)
+        {
+            consultas[i, 0] = int.Parse(arqEntrada.ReadLine());
+            consultas[i, 1] = int.Parse(arqEntrada.ReadLine());
+        }
+
+        ExibeResultados(crmMedicos, especialidadeMedicos, idadePacientes, consultas);
+    }
+
+    static void ExibeResultados( int[] Medicos, string[] Especialidades,int[] Idades,int[,] Consultas)
+    {
+        int qtdPediatria = 0;
+        int qtdNaoNeurologia = 0;
+        int qtdUrologia = 0;
+        int somaIdadesUrologia = 0;
+
+        for (int i = 0; i < Consultas.GetLength(0); i++)
+        {
+            int crm = Consultas[i, 0];
+            int cpf = Consultas[i, 1];
+            string especialidade = BuscaEspecialidade(Medicos, Especialidades, crm);
+
+            if (especialidade == "Pediatria")
+                qtdPediatria++;
+
+            if (especialidade != "Neurologia")
+                qtdNaoNeurologia++;
+
+            if (especialidade == "Urologia")
+            {
+                int posicaoPaciente = BuscaPaciente(cpfPacientes, cpf);
+
+                if (posicaoPaciente != -1)
+                {
+                    somaIdadesUrologia += Idades[posicaoPaciente];
+                    qtdUrologia++;
+                }
+            }
+        }
+
+        double mediaIdadesUrologia = 0;
+
+        if (qtdUrologia > 0)
+            mediaIdadesUrologia = (double)somaIdadesUrologia / qtdUrologia;
+
+        EscreverSaida($"Quantidade de consultas de pediatras: {qtdPediatria}");
+        EscreverSaida($"Quantidade de consultas de médicos não neurologistas: {qtdNaoNeurologia}");
+        EscreverSaida($"Soma das idades dos pacientes atendidos por urologistas: {somaIdadesUrologia}");
+        EscreverSaida($"Média das idades dos pacientes atendidos por urologistas: {mediaIdadesUrologia.ToString("F2")}");
+    }
 }

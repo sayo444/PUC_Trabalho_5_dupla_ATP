@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Trabalho 5 dupla")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+42016f055fc0d80d03291712d826bfe2d928f101")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5bf5ee79a1893baddc3d482779cff2ba51cb853e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Trabalho 5 dupla")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Trabalho 5 dupla")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
